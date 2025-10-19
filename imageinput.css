@@ -1,0 +1,12 @@
+.image1{
+background-image:url(evening.jpg) ;
+color: white;
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-size: cover;
+background-position:center ;
+height: 500px;
+}
+.submain{
+    text-align: center;
+}
